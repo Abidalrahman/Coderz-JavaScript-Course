@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Order Processing</title>
+  </head>
+
+  <body>
+    <div class="order-card">
+      <h2>Order Processing</h2>
+
+      <form class="order-form" id="orderForm">
+        <div class="input-group">
+          <label for="customerName">Customer name</label>
+          <input type="text" id="customerName" />
+        </div>
+
+        <div class="input-group">
+          <label for="total">Total (JOD)</label>
+          <input type="text" id="total" />
+        </div>
+
+        <button type="submit" class="confirm-btn">Confirm order</button>
+
+        <button type="button" class="cancel-btn" id="cancelBtn" disabled>
+          Cancel
+        </button>
+      </form>
+
+      <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
