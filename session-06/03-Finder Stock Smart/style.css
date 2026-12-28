@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.order-card {
+  width: 100%;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.order-card h2 {
+  font-size: 22px;
+  color: #1e293b;
+  margin: 0 0 15px;
+}
+
+.order-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #334155;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  padding: 11px 17px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.confirm-btn {
+  background-color: #00796b;
+  color: white;
+}
+
+.confirm-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Log Styling */
+
+#log {
+  margin: 12px 0 0;
+  padding: 12px 12px 12px 35px;
+  background-color: #f1f5f9;
+  border-radius: 6px;
+  color: #334155;
+  font-size: 14px;
+}
+
+#log:empty {
+  display: none;
+}
+
+#log li {
+  padding: 4px 0;
+}
+
+/* Result Styling */
+
+#result {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#result:empty {
+  display: none;
+}
+
+#result.success-message {
+  background-color: #dff5ed;
+  color: #086b56;
+}
+
+#result.error-message {
+  background-color: #fde8e8;
+  color: #b42318;
+}
+
+#result.warning-message {
+  background-color: #fff7ed;
+  color: #c2410c;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+  .order-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
